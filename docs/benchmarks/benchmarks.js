@@ -27,7 +27,7 @@ export function mountBenchmarks(root) {
   root.classList.add('bm');
   const panels = [
     ['teacher','teacher vs. student'],
-    ['models','vla configurations'],
+    ['models','VLA configurations'],
     ['flow','flow disturbance'],
     ['timing','inference time']
   ];

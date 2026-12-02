@@ -3,7 +3,7 @@ const modules = [
   ['multimodal-demo', './navigation/navigation.js?v=8f373955f9', 'mountMultimodal'],
   ['zero-scores', './navigation/scores.js?v=90f92820cd', 'mountScores'],
   ['zero-demo', './navigation/navigation.js?v=8f373955f9', 'mountZeroShot'],
-  ['bench-demo', './benchmarks/benchmarks.js?v=4b4b763cd7', 'mountBenchmarks'],
+  ['bench-demo', './benchmarks/benchmarks.js?v=6745d69183', 'mountBenchmarks'],
   ['treatment-demo', './treatment/treatment.js?v=cef6e7937c', 'mountTreatment'],
   ['atlas-demo', './navigation/navigation.js?v=8f373955f9', 'mountAtlas']
 ];

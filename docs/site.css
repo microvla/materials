@@ -61,6 +61,8 @@ footer{background:#eef4ff}.foot-inner{min-height:80px;justify-content:flex-end}.
 .hero h1,.chapter>h2{font-weight:700}
 .chapter :is(h3,h4,.mv-title,.tr-clip figcaption strong,.flow-scenes figcaption,.case-grid>strong){
   font-weight:700;
+}
+.chapter :is(h3,h4,.tr-clip figcaption strong,.case-grid>strong){
   text-transform:lowercase;
 }
 
@@ -79,3 +81,6 @@ footer{background:#eef4ff}.foot-inner{min-height:80px;justify-content:flex-end}.
 .paper-actions .primary-link{margin:0}
 .paper-download{font-size:.9rem;color:var(--brand);text-underline-offset:3px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+#flow-demo figure:has(.flow-viewport[data-outcome="timeout"]) figcaption{color:#000}
+#bm-models{text-transform:none}
