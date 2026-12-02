@@ -1,0 +1,61 @@
+layout,split,method,architecture,action_head,successes,episodes,success_rate
+01_simple_y_split,training,MicroVLA,π0.5,Flow matching,198,200,0.99
+01_simple_y_split,training,OpenVLA–L1,OpenVLA-7B,L1 regression,183,200,0.915
+01_simple_y_split,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,139,200,0.695
+01_simple_y_split,training,Fused PPO,State-based PPO,,2514,2560,0.98203125
+02_four_channel_clean_ladder,training,MicroVLA,π0.5,Flow matching,192,200,0.96
+02_four_channel_clean_ladder,training,OpenVLA–L1,OpenVLA-7B,L1 regression,159,200,0.795
+02_four_channel_clean_ladder,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,133,200,0.665
+02_four_channel_clean_ladder,training,Fused PPO,State-based PPO,,2339,2560,0.913671875
+03_triangle_bypass,training,MicroVLA,π0.5,Flow matching,193,200,0.965
+03_triangle_bypass,training,OpenVLA–L1,OpenVLA-7B,L1 regression,173,200,0.865
+03_triangle_bypass,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,151,200,0.755
+03_triangle_bypass,training,Fused PPO,State-based PPO,,2367,2560,0.924609375
+04_t_branch_upper_lower,training,MicroVLA,π0.5,Flow matching,193,200,0.965
+04_t_branch_upper_lower,training,OpenVLA–L1,OpenVLA-7B,L1 regression,182,200,0.91
+04_t_branch_upper_lower,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,137,200,0.685
+04_t_branch_upper_lower,training,Fused PPO,State-based PPO,,2408,2560,0.940625
+05_diamond_bypass,training,MicroVLA,π0.5,Flow matching,188,200,0.94
+05_diamond_bypass,training,OpenVLA–L1,OpenVLA-7B,L1 regression,184,200,0.92
+05_diamond_bypass,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,123,200,0.615
+05_diamond_bypass,training,Fused PPO,State-based PPO,,2354,2560,0.91953125
+06_double_y_simple,training,MicroVLA,π0.5,Flow matching,200,200,1.0
+06_double_y_simple,training,OpenVLA–L1,OpenVLA-7B,L1 regression,182,200,0.91
+06_double_y_simple,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,143,200,0.715
+06_double_y_simple,training,Fused PPO,State-based PPO,,2513,2560,0.981640625
+07_wide_trifurcation,training,MicroVLA,π0.5,Flow matching,182,200,0.91
+07_wide_trifurcation,training,OpenVLA–L1,OpenVLA-7B,L1 regression,161,200,0.805
+07_wide_trifurcation,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,81,200,0.405
+07_wide_trifurcation,training,Fused PPO,State-based PPO,,2168,2560,0.846875
+08_offset_y_clean,training,MicroVLA,π0.5,Flow matching,177,200,0.885
+08_offset_y_clean,training,OpenVLA–L1,OpenVLA-7B,L1 regression,160,200,0.8
+08_offset_y_clean,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,131,200,0.655
+08_offset_y_clean,training,Fused PPO,State-based PPO,,2135,2560,0.833984375
+09_simple_angular_mesh,training,MicroVLA,π0.5,Flow matching,196,200,0.98
+09_simple_angular_mesh,training,OpenVLA–L1,OpenVLA-7B,L1 regression,169,200,0.845
+09_simple_angular_mesh,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,139,200,0.695
+09_simple_angular_mesh,training,Fused PPO,State-based PPO,,2481,2560,0.969140625
+10_long_gentle_s_with_y,training,MicroVLA,π0.5,Flow matching,163,200,0.815
+10_long_gentle_s_with_y,training,OpenVLA–L1,OpenVLA-7B,L1 regression,158,200,0.79
+10_long_gentle_s_with_y,training,OpenVLA–diffusion,OpenVLA-7B,Diffusion,107,200,0.535
+10_long_gentle_s_with_y,training,Fused PPO,State-based PPO,,1993,2560,0.778515625
+11_default,held-out,MicroVLA,π0.5,Flow matching,198,200,0.99
+11_default,held-out,OpenVLA–L1,OpenVLA-7B,L1 regression,158,200,0.79
+11_default,held-out,OpenVLA–diffusion,OpenVLA-7B,Diffusion,103,200,0.515
+11_default,held-out,Fused PPO,State-based PPO,,1445,2560,0.564453125
+12_default_2,held-out,MicroVLA,π0.5,Flow matching,187,200,0.935
+12_default_2,held-out,OpenVLA–L1,OpenVLA-7B,L1 regression,145,200,0.725
+12_default_2,held-out,OpenVLA–diffusion,OpenVLA-7B,Diffusion,97,200,0.485
+12_default_2,held-out,Fused PPO,State-based PPO,,1307,2560,0.510546875
+13_branch_like,held-out,MicroVLA,π0.5,Flow matching,173,200,0.865
+13_branch_like,held-out,OpenVLA–L1,OpenVLA-7B,L1 regression,176,200,0.88
+13_branch_like,held-out,OpenVLA–diffusion,OpenVLA-7B,Diffusion,69,200,0.345
+13_branch_like,held-out,Fused PPO,State-based PPO,,1196,2560,0.4671875
+14_complex,held-out,MicroVLA,π0.5,Flow matching,176,200,0.88
+14_complex,held-out,OpenVLA–L1,OpenVLA-7B,L1 regression,134,200,0.67
+14_complex,held-out,OpenVLA–diffusion,OpenVLA-7B,Diffusion,80,200,0.4
+14_complex,held-out,Fused PPO,State-based PPO,,1136,2560,0.44375
+15_overlap_four,held-out,MicroVLA,π0.5,Flow matching,115,200,0.575
+15_overlap_four,held-out,OpenVLA–L1,OpenVLA-7B,L1 regression,106,200,0.53
+15_overlap_four,held-out,OpenVLA–diffusion,OpenVLA-7B,Diffusion,70,200,0.35
+15_overlap_four,held-out,Fused PPO,State-based PPO,,895,2560,0.349609375

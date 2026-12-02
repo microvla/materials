@@ -1,0 +1,19 @@
+.sc-comparison { min-width:0; }
+.sc-replay { margin-top:16px; border:1px solid var(--brand-light); border-radius:24px; background:#fff; color:var(--brand); padding:7px 15px; font:500 .88rem/1.4 var(--font-sans); cursor:pointer; }
+.sc-replay:hover { background:#eff5ff; }
+.sc-plots { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.sc-plots figure { min-width:0; margin:0; padding:14px 10px 0; border-top:1px solid #cad8e8; }
+.sc-plots h3 { margin:0 0 5px 4px; font-size:1.03rem; color:#18344d; }
+.sc-plots figcaption { margin:6px 0 0 4px; font-size:.89rem; color:#506473; }
+.sc-plots svg { display:block; width:100%; overflow:visible; font-family:var(--font-sans); }
+.sc-grid { stroke:#d9e2ea; stroke-width:1; }
+.sc-tick { fill:#526674; font-size:12px; }
+.sc-method { font-size:13px; font-weight:550; fill:#263d4d; }
+.sc-whisker,.sc-caps,.sc-median,.sc-mean { stroke:var(--series-ink); }
+.sc-whisker,.sc-caps { fill:none; stroke-width:1.1; }
+.sc-median { stroke-width:2; }
+.sc-box { fill:var(--series); fill-opacity:.18; stroke:var(--series); stroke-opacity:.48; }
+.sc-dots circle { fill:var(--series); fill-opacity:.45; }
+.sc-mean { fill:white; stroke-width:2; }
+.sc-value { fill:var(--series-ink); font-size:15px; font-weight:650; font-variant-numeric:tabular-nums; }
+@media(max-width:780px) { .sc-plots {grid-template-columns:1fr;gap:12px;} .sc-plots figure{padding-inline:0;} }
