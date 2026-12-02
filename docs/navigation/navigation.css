@@ -57,3 +57,5 @@
 .atlas-pin text{fill:#172932;font:600 13px sans-serif;stroke:white;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
 .mv-episode{color:#36495b;font-size:.9rem;margin-top:4px}
 .mv-cross{color:#912f16;font-size:1.2rem}
+
+#zero-demo .case-grid h3[data-method="ppo"]{color:#000}

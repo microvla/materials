@@ -1,11 +1,11 @@
 const modules = [
   ['flow-demo', './flow/flow.js?v=35a1cf412e', 'mountFlow'],
-  ['multimodal-demo', './navigation/navigation.js?v=9bff7b357a', 'mountMultimodal'],
+  ['multimodal-demo', './navigation/navigation.js?v=8f373955f9', 'mountMultimodal'],
   ['zero-scores', './navigation/scores.js?v=90f92820cd', 'mountScores'],
-  ['zero-demo', './navigation/navigation.js?v=9bff7b357a', 'mountZeroShot'],
+  ['zero-demo', './navigation/navigation.js?v=8f373955f9', 'mountZeroShot'],
   ['bench-demo', './benchmarks/benchmarks.js?v=4b4b763cd7', 'mountBenchmarks'],
   ['treatment-demo', './treatment/treatment.js?v=cef6e7937c', 'mountTreatment'],
-  ['atlas-demo', './navigation/navigation.js?v=9bff7b357a', 'mountAtlas']
+  ['atlas-demo', './navigation/navigation.js?v=8f373955f9', 'mountAtlas']
 ];
 for (const [id, path, name] of modules) {
   const target = document.getElementById(id);

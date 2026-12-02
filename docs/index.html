@@ -7,8 +7,8 @@
   <meta name="description" content="MicroVLA guides liquid-metal microrobots through branching vessels using images, language and feedback control. Explore its performance in simulation and in a physical vessel phantom.">
   <title>Generalizable liquid-metal microrobot autonomy through hierarchical vision–language–action control · MicroVLA</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./site.css?v=97750eaeac">
-  <script type="module" src="./app.js?v=917ab8394c"></script>
+  <link rel="stylesheet" href="./site.css?v=709c517070">
+  <script type="module" src="./app.js?v=94d99df945"></script>
 </head>
 <body>
   <a class="skip" href="#flow">Skip to the experiments</a>
@@ -57,7 +57,7 @@
     <section id="zero-shot" class="chapter wrap">
       <h2>Zero-Shot Navigation</h2>
       <div class="chapter-caption">
-        <p><strong>MicroVLA</strong> carries what it learns about navigation into unfamiliar vessels. In simulation, it reached the target in <strong>94.1%</strong> of runs on the ten training layouts and <strong>84.9%</strong> on five layouts it had never seen during training. On those unseen layouts, its RL teacher reached the target in <strong>46.7%</strong> of runs.</p>
+        <p>On five vessel layouts held out during training, <strong>MicroVLA</strong> reached its target in <strong>84.9%</strong> of simulated runs, compared with <strong>46.7%</strong> for its PPO teacher. On the ten training layouts, <strong>MicroVLA</strong> reached <strong>94.1%</strong>.</p>
         <p class="caption-note">Each dot summarizes a group of runs (20 for a VLA model, 128 for PPO). The open circle tracks the mean as groups are added. The box covers the middle half of the groups, and its center line marks the median.</p>
       </div>
       <div id="zero-scores" class="demo"></div>

@@ -8,7 +8,7 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const local = name => new URL(name, import.meta.url).href;
 const css = document.createElement('link');
 css.rel='stylesheet';
-css.href=local('navigation.css?v=68696b9376');
+css.href=local('navigation.css?v=e93c97671d');
 document.head.append(css);
 
 function prepare(root) { root.classList.add('mv-block'); }
@@ -107,9 +107,9 @@ export async function mountZeroShot(root) {
       cards.push({key,...pair[method],goal:pair.goal});
       return `<figure><canvas aria-label="${title} trajectory on ${NAMES[Number(key)-1]}" role="img"></canvas></figure>`;
     }).join('');
-    return '<h3>'+title+'</h3>'+cells;
+    return '<h3 data-method="'+method+'">'+title+'</h3>'+cells;
   }).join('');
-  root.innerHTML = '<div class="case-scroll" tabindex="0" role="region" aria-label="Navigation cases by layout"><div class="case-grid">'+html+'</div></div><div class="mv-controls"><button class="mv-pause" type="button"></button><span>○ Start　◎ Goal　× Failed endpoint</span></div><p class="chapter-caption">Each column shows two runs with the same start and goal. <strong>MicroVLA</strong> reaches the goal on layouts 11, 13 and 14. Both methods fail on layouts 12 and 15. Crosses mark the final positions of failed runs.</p>';
+  root.innerHTML = '<div class="case-scroll" tabindex="0" role="region" aria-label="Navigation cases by layout"><div class="case-grid">'+html+'</div></div><div class="mv-controls"><button class="mv-pause" type="button"></button><span>○ Start　◎ Goal　× Failed endpoint</span></div><p class="chapter-caption">From the same starting points, <strong>MicroVLA</strong> reaches all five targets shown here. PPO-fused reaches two and misses the other three.</p>';
   const buttons = root.querySelector('button');
   const canvases = [...root.querySelectorAll('canvas')];
   let views=[],elapsed=reducedMotion.matches?6000:0,playing=!reducedMotion.matches,visible=false,last=null,frame=0;
