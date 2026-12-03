@@ -7,7 +7,7 @@
   <meta name="description" content="MicroVLA guides liquid-metal microrobots through branching vessels using images, language and feedback control. Explore its performance in simulation and in a physical vessel phantom.">
   <title>Generalizable liquid-metal microrobot autonomy through hierarchical vision–language–action control · MicroVLA</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./site.css?v=4e60445461">
+  <link rel="stylesheet" href="./site.css?v=73a434775b">
   <script type="module" src="./app.js?v=0da89562a3"></script>
 </head>
 <body>
@@ -26,8 +26,14 @@
       <div class="wrap hero-inner">
         <article class="paper-card" id="study">
           <h1 id="project-title">Generalizable <span>liquid-metal</span> microrobot autonomy through hierarchical <span>vision–language–action</span> control</h1>
-          <p class="authors">Muxi Tao*, Jin Zhang*, Gene Wen, Haonan Tan, Yibo Li, Haohui Li, Shili Tang, Yingtong Zhou, Fuhong Wang, Wenqiang Li, Qichen Peng, Yuxing Han, and Hongzhang Wang.</p>
-          <p class="note">* Equal contribution. Corresponding authors are Yuxing Han and Hongzhang Wang.</p>
+          <p class="authors">Muxi Tao<sup>1,#</sup>, Jin Zhang<sup>2,#</sup>, Gene Wen<sup>3</sup>, Haonan Tan<sup>1</sup>, Yibo Li<sup>1</sup>, Haohui Li<sup>2</sup>, Shili Tang<sup>2</sup>, Yingtong Zhou<sup>2</sup>, Fuhong Wang<sup>2</sup>, Wenqiang Li<sup>4</sup>, Qichen Peng<sup>4</sup>, Yuxing Han<sup>1,*</sup>, Hongzhang Wang<sup>2,*</sup></p>
+          <ol class="affiliations" aria-label="Institutional affiliations">
+            <li>Department of Data Science and Information Technology, Shenzhen International Graduate School, Tsinghua University, Shenzhen 518055, China</li>
+            <li>Institute of Materials Research &amp; Center of Double Helix, Shenzhen International Graduate School, Tsinghua University, Shenzhen 518055, China</li>
+            <li>Division of Computer Science, Data Science, and Engineering, New York University Shanghai, Shanghai 200124, China</li>
+            <li>Department of Neurosurgery, Beijing Tiantan Hospital and Beijing Neurosurgical Institute, Capital Medical University, Beijing 100071, China</li>
+          </ol>
+          <p class="note"># Equal contribution. * Corresponding authors are Yuxing Han and Hongzhang Wang.</p>
           <h2 class="abstract-heading">Abstract</h2>
           <p class="paper-abstract">Liquid-metal microrobots can deform to navigate confined vascular spaces, but robust control remains challenging because their motion varies with vessel geometry, flow and magnetic actuation, making learned control difficult to transfer across vascular layouts. Here we present <strong>MicroVLA</strong>, a hierarchical framework that combines a vision–language–action (VLA) model with a reusable reinforcement-learning (RL) controller. The VLA model uses vascular images, robot states and language instructions to generate navigation commands at 3 Hz, while the RL controller translates them into actuation commands at ~20 Hz. Trained only on successful trajectories from an RL demonstrator, <strong>MicroVLA</strong> achieved 94.1% mean navigation success across ten training layouts and 84.9% zero-shot success across five unseen vascular topologies, outperforming its RL demonstrator. In a branched physical phantom, one policy completed four consecutive language-specified navigation stages and, with a predefined repeated-impact sequence, navigated to and expelled a model thrombus. Together, these results demonstrate the potential of combining vision–language reasoning with adaptive control to achieve generalizable microrobot navigation across diverse environments.</p>
           <div class="paper-actions"><a class="primary-link" href="#flow">Explore experiments</a><a class="primary-link" href="https://github.com/microvla/materials">Code and data</a></div>
