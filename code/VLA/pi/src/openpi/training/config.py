@@ -803,7 +803,8 @@ _CONFIGS = [
             action_expert_variant="gemma_300m_lora",
         ),
         data=LeRobotMicroEnvDataConfig(
-            repo_id="anonymous/microenv_ppo_no_distance_2000",
+            repo_id="microenv_ppo_no_distance_2000",
+            assets=AssetsConfig(asset_id="microenv_ppo_no_distance_2000"),
             base_config=DataConfig(prompt_from_task=True),
         ),
         weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi05_base/params"),

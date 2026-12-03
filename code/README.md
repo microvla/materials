@@ -84,7 +84,7 @@ We built this module on the OpenPI source tree with local MicroEnv changes. We
 trained with Python 3.11.15, JAX 0.5.3 and Flax 0.10.2. Use the bundled
 `uv.lock` and set `HF_LEROBOT_HOME` to the intended local dataset root. The
 default simulation config expects the dataset repo ID
-`anonymous/microenv_ppo_no_distance_2000` and the base pi0.5 weights named in
+`microenv_ppo_no_distance_2000` and the base pi0.5 weights named in
 `src/openpi/training/config.py`; substitute your own repo ID after conversion.
 
 ```bash
@@ -92,7 +92,7 @@ cd VLA/pi  # from the archive root
 uv sync --locked
 export HF_LEROBOT_HOME=/path/to/lerobot-data
 uv run examples/microenv/convert_microenv_data_to_lerobot.py \
-  /path/to/ppo-demos --repo-id anonymous/microenv_ppo_no_distance_2000 \
+  --data-dir /path/to/ppo-demos --repo-id microenv_ppo_no_distance_2000 \
   --no-goal-distance
 uv run scripts/compute_norm_stats.py pi05_microenv_lora
 CUDA_VISIBLE_DEVICES=0 WANDB_MODE=offline \
@@ -101,3 +101,21 @@ CUDA_VISIBLE_DEVICES=0 WANDB_MODE=offline \
 
 We retain the real-data and clot-data conversion scripts and configs in
 `VLA/pi` for their respective training cohorts.
+
+## MicroVLA simulation demo
+
+From `code/VLA/pi/`, install the evaluation environment, download the fine-tuned model, and run:
+
+```bash
+bash scripts/setup_microenv_eval.sh
+bash scripts/download_microvla.sh
+GPU=0 bash scripts/run_microenv_openpi_eval_layouts.sh
+```
+
+The default runs 15 layouts with 10 episodes per layout, with a maximum of 500 steps per episode. For a short startup demo:
+
+```bash
+GPU=0 MAX_LAYOUTS=1 NUM_TRIALS=1 MAX_STEPS=8 bash scripts/run_microenv_openpi_eval_layouts.sh
+```
+
+Outputs include `eval_rollouts.csv`, `eval_summary.csv`, `eval_report.md`, per-episode MP4 videos and trajectory JSON files, under `experiments/logs/microenv_openpi_multi/`. Set `OUTPUT_ROOT` to choose another output directory and `CHECKPOINT_DIR` to choose another model directory. This inference demo uses the bundled simulator layouts and does not require expert demonstration data.

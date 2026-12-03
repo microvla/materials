@@ -5,7 +5,7 @@ Example:
   HF_LEROBOT_HOME=/path/to/lerobot-cache \
   uv run examples/microenv/convert_microenv_data_to_lerobot.py \
     --data-dir /path/to/vla_demos_ppo_no_distance_2000 \
-    --repo-id anonymous/microenv_ppo_no_distance_2000 \
+    --repo-id microenv_ppo_no_distance_2000 \
     --overwrite
 """
 
@@ -55,7 +55,7 @@ def _prepare_states(states: np.ndarray, no_goal_distance: bool) -> np.ndarray:
 def main(
     data_dir: Path,
     *,
-    repo_id: str = "anonymous/microenv_ppo_no_distance_2000",
+    repo_id: str = "microenv_ppo_no_distance_2000",
     fps: int = 10,
     overwrite: bool = False,
     include_failures: bool = False,
