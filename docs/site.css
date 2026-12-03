@@ -1,4 +1,4 @@
-:root{--font-sans:sans-serif;--font-title:Georgia,"Times New Roman",serif;--brand:#0053D6;--brand-light:#A8CAFF;font:100%/1.55 var(--font-sans);color:#162733;background:#fff;--line:#dce2e5;--pad:clamp(20px,5.6vw,90px);--max:1360px;--card-width:min(calc(100% - 24px),clamp(840px,72vw,1040px));--card-padding:clamp(14px,2.3vw,32px);font-synthesis:none}
+:root{--hero-seam:#102543;--font-sans:sans-serif;--font-title:Georgia,"Times New Roman",serif;--brand:#0053D6;--brand-light:#A8CAFF;font:100%/1.55 var(--font-sans);color:#162733;background:#fff;--line:#dce2e5;--pad:clamp(20px,5.6vw,90px);--max:1360px;--card-width:min(calc(100% - 24px),clamp(840px,72vw,1040px));--card-padding:clamp(14px,2.3vw,32px);font-synthesis:none}
 *{box-sizing:border-box}body{margin:0}button,select,input{font:inherit}a{color:inherit}button,a{touch-action:manipulation}
 :focus-visible{outline:3px solid var(--brand);outline-offset:4px} .wrap{width:min(100%,var(--max));margin-inline:auto;padding-inline:var(--pad)}
 .skip{position:fixed;z-index:20;top:-6rem;background:white;padding:12px}.skip:focus{top:0}
@@ -70,8 +70,12 @@ footer{background:#eef4ff}.foot-inner{min-height:80px;justify-content:flex-end}.
 .hero-inner .hero-caption{right:0}
 .hero-inner{min-height:0;justify-content:center;padding-block:clamp(45px,7vw,100px) clamp(74px,7vw,100px)}
 .hero-film{left:0}
-.hero-shade{background:linear-gradient(105deg,rgba(14,36,66,.84),rgba(14,36,66,.58))}
-.abstract-band{padding-block:clamp(24px,3vw,44px);background:linear-gradient(180deg,#102543,#09172a)}
+.hero-shade{
+  background:
+    linear-gradient(to bottom, transparent 32%, rgba(16,37,67,.28) 58%, rgba(16,37,67,.82) 85%, var(--hero-seam) 100%),
+    linear-gradient(105deg,rgba(14,36,66,.84),rgba(14,36,66,.50));
+}
+.abstract-band{padding-block:clamp(24px,3vw,44px);background:linear-gradient(180deg,var(--hero-seam),#09172a)}
 .paper-card{margin-inline:auto;width:var(--card-width);padding:var(--card-padding);background:white;border:0;color:#111;border-radius:clamp(16px,2vw,28px);font-family:var(--font-title)}
 .paper-heading{width:100%;font-family:var(--font-title);color:white}
 .paper-heading h1{color:white}
