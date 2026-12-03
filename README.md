@@ -37,7 +37,7 @@ The script downloads the OpenVLA and π0.5 base weights to `code/checkpoints/` a
 
 ## 3. Demo with the released MicroVLA checkpoint
 
-For a first-time demo setup on a Linux workstation with a sustained 10 MB/s connection, allow an estimated 30–60 minutes to install the environment and download the model weights and tokenizer (the simulation layouts are included in the repository).
+For a first-time demo setup on a Linux workstation with a sustained 10 MB/s connection, allow an estimated 2 hours to install the environment and download the model weights and tokenizer (the simulation layouts are included in the repository).
 
 The demo takes inputs directly from the bundled simulator. Install `uv`, then run the following commands from `code/VLA/pi/` to install the evaluation environment, download the fine-tuned weights (about 5.9 GiB), and run one eight-step episode. The checkpoint is available on [Hugging Face](https://huggingface.co/microvla/microvla-weights).
 
