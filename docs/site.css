@@ -85,5 +85,4 @@ footer{background:#eef4ff}.foot-inner{min-height:80px;justify-content:flex-end}.
 #flow-demo figure:has(.flow-viewport[data-outcome="timeout"]) figcaption{color:#000}
 #bm-models{text-transform:none}
 
-.paper-card .affiliations{margin:.65rem 0 0;padding-left:1.4em;font-size:.9rem;line-height:1.45;color:#202830}
-.paper-card .affiliations li+li{margin-top:.2em}
+.paper-card .affiliations{margin:.65rem 0 0;display:flex;flex-wrap:wrap;gap:.2em 1em;font-size:.9rem;line-height:1.45;color:#202830}
