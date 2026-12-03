@@ -8,7 +8,7 @@
 .top-nav a:hover,.foot-inner>a:hover{text-decoration:underline;text-underline-offset:4px}
 .hero{position:relative;isolation:isolate;background:#102750;color:#f5fcff;overflow:hidden}
 .hero-film,.hero-shade{position:absolute;inset:0;z-index:-1;pointer-events:none}
-.hero-film{left:34%;background:#0c1c36}.hero-film video{width:100%;height:100%;display:block;object-fit:cover;object-position:52% 50%;opacity:.9;mix-blend-mode:screen}
+.hero-film{overflow:hidden;background:#0c1c36}.hero-film video{width:100%;height:100%;display:block;object-fit:cover;object-position:52% 50%;transform:scale(1.05) translateX(-2%);opacity:.9;mix-blend-mode:screen}
 .hero-film::after{content:"";position:absolute;inset:0;background:var(--brand-light);mix-blend-mode:color;opacity:.63}
 .hero-shade{background:linear-gradient(90deg,#102b57 0%,#102b57 32%,rgba(16,43,87,.97) 44%,rgba(16,43,87,.80) 53%,transparent 73%),linear-gradient(0deg,rgba(2,12,20,.7),transparent 26%)}
 .hero-inner{position:relative;min-height:clamp(360px,31vw,465px);display:flex;align-items:center}
@@ -39,7 +39,7 @@ footer{background:#eef4ff}.foot-inner{min-height:80px;justify-content:flex-end}.
 @media(prefers-reduced-motion:no-preference){.primary-link,.scroll-links a{transition:background .16s,color .16s,border-color .16s}}
 #flow-demo .flow-scenes figure{display:flex;flex-direction:column}
 #flow-demo .flow-scenes figcaption{order:-1;padding:0 0 9px}
-@media(max-width:600px){.hero-film{left:0}.hero-film video{object-fit:cover;object-position:50% 55%}}
+@media(max-width:600px){.hero-film{left:0}.hero-film video{object-fit:cover;object-position:52% 55%}}
 
 .chapter .chapter-caption,
 .chapter .bm-finding,
@@ -69,7 +69,11 @@ footer{background:#eef4ff}.foot-inner{min-height:80px;justify-content:flex-end}.
 .hero-inner.wrap,.scroll-links.wrap{width:var(--card-width);padding-inline:0}
 .hero-inner .hero-caption{right:0}
 .hero-inner{min-height:0;justify-content:center;padding-block:clamp(45px,7vw,100px) clamp(74px,7vw,100px)}
-.hero-film{left:0}
+.hero-film::before{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);
+  mask-image:linear-gradient(to right,#000,transparent 16%,transparent 84%,#000);
+}
 .hero-shade{
   background:
     linear-gradient(to bottom, transparent 32%, rgba(16,37,67,.28) 58%, rgba(16,37,67,.82) 85%, var(--hero-seam) 100%),
