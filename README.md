@@ -102,3 +102,9 @@ GPU=0 bash code/VLA/pi/scripts/run_microenv_openpi_eval_layouts.sh
 ```
 
 This evaluates your checkpoint across the same 15 layouts and writes the outputs described in section 3. The single-layout launcher is `code/VLA/pi/scripts/run_microenv_openpi_eval.sh`. Model inference and the simulation loop are implemented in `code/VLA/pi/examples/microenv/run_microenv_eval.py`.
+
+## Software license
+
+The original MicroVLA source code is available under the [MIT License](LICENSE), an [OSI-approved open source license](https://opensource.org/license/mit). You may use, modify, and distribute the code for research or commercial purposes, provided you retain the copyright and permission notices in copies or substantial portions of the software.
+
+Third-party components retain their respective licenses. The MIT grant covers the original software only and excludes model weights, figure data, videos, and ethics documents.
