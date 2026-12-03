@@ -82,6 +82,8 @@ python collect_ppo_dataset.py \
 
 ### Step 3. Fine-tune a VLA model
 
+MicroVLA fine-tuning reached the released 3,000-step checkpoint in about 11 hours 25 minutes with a batch size of 64. At the observed rate, a 30,000-step run would take approximately 115 hours (about five days), excluding PPO training and demonstration collection.
+
 Choose the model and prepare the demonstrations collected in step 2. Set the dataset and base-weight paths, GPU selection, training budget, and output directory before launching. Data conversion and training commands are provided in the [training guide](code/README.md).
 
 | Model | Data preparation | Training entry point and settings |
