@@ -1,0 +1,301 @@
+method,architecture,action_head,layout,repeat,latency_ms,output_shape,backend
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,0,156.26374,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,1,155.287671,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,2,155.890675,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,3,156.23579,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,4,155.455529,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,5,157.079531,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,6,155.35134,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,7,155.771396,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,8,155.225722,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,9,155.610788,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,10,155.946944,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,11,155.760357,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,12,155.363281,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,13,155.237352,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,14,155.703987,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,15,156.403398,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,16,155.930744,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,17,155.41028,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,18,154.886096,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,19,154.499841,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,20,154.483621,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,21,155.302272,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,22,157.391847,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,23,154.975465,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,24,154.859297,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,25,154.286523,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,26,155.147073,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,27,155.653077,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,28,155.716577,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,29,155.258062,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,30,154.884587,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,31,154.718529,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,32,154.422862,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,33,155.166543,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,34,156.186031,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,35,157.517026,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,36,155.672207,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,37,155.333672,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,38,155.527009,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,39,155.576888,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,40,156.185271,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,41,155.736456,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,42,154.861627,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,43,154.755057,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,44,155.363351,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,45,160.49313,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,46,159.909987,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,47,155.563028,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,48,155.698787,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,49,159.737499,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,50,159.408413,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,51,155.551098,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,52,155.262172,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,53,156.348799,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,54,155.284572,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,55,156.025673,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,56,162.791423,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,57,157.571145,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,58,156.053832,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,59,155.344492,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,60,156.095472,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,61,156.731585,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,62,156.466107,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,63,156.151492,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,64,155.877484,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,65,156.069563,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,66,156.193731,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,67,155.510039,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,68,155.941884,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,69,155.162523,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,70,155.710246,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,71,155.597738,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,72,155.735996,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,73,156.091262,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,74,156.061023,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,75,157.620084,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,76,158.443615,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,77,158.141058,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,78,155.858215,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,79,155.625258,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,80,155.653248,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,81,155.742086,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,82,155.829246,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,83,155.993904,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,84,155.184593,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,85,155.626818,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,86,155.812575,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,87,157.724623,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,88,156.818824,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,89,156.163331,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,90,160.993164,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,91,157.282998,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,92,156.819414,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,93,156.577707,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,94,156.130032,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,95,155.891494,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,96,155.744656,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,97,155.784056,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,98,155.693527,"[8, 2]",jax
+MicroVLA,π0.5,Flow matching,08_offset_y_clean,99,156.208721,"[8, 2]",jax
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,0,129.015222,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,1,128.929252,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,2,129.819372,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,3,130.622983,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,4,129.772082,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,5,129.350937,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,6,129.102551,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,7,129.914761,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,8,130.008779,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,9,135.339897,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,10,130.274227,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,11,130.609132,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,12,129.037991,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,13,128.997141,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,14,128.655696,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,15,129.385947,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,16,129.424127,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,17,129.236949,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,18,129.184879,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,19,128.484117,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,20,128.892113,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,21,130.381065,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,22,130.438554,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,23,130.270757,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,24,129.645855,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,25,142.178677,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,26,131.806169,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,27,131.410173,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,28,132.47263,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,29,130.354886,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,30,129.652474,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,31,130.339646,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,32,130.710541,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,33,131.445823,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,34,130.201918,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,35,131.848349,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,36,130.542674,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,37,129.97235,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,38,129.688004,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,39,130.311727,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,40,130.718802,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,41,128.959582,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,42,129.867431,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,43,137.926567,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,44,131.350784,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,45,131.327854,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,46,133.143043,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,47,129.500545,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,48,129.483006,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,49,129.507866,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,50,130.916169,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,51,133.896734,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,52,131.450443,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,53,129.97916,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,54,131.130106,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,55,129.807052,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,56,129.501966,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,57,129.679044,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,58,131.151856,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,59,130.876939,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,60,130.545323,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,61,129.449246,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,62,129.99252,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,63,129.9225,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,64,129.419937,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,65,130.365646,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,66,131.590891,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,67,130.080139,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,68,132.215314,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,69,130.668902,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,70,131.470722,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,71,136.036469,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,72,130.268127,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,73,130.218017,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,74,130.531424,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,75,130.86614,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,76,129.922521,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,77,130.01777,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,78,130.01488,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,79,130.377106,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,80,130.740581,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,81,131.043148,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,82,133.825655,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,83,129.98197,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,84,130.422065,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,85,130.505323,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,86,129.904191,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,87,131.125896,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,88,131.758349,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,89,130.377345,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,90,129.840952,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,91,130.92395,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,92,131.865148,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,93,143.858807,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,94,131.342044,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,95,133.341071,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,96,132.271713,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,97,131.297615,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,98,131.694319,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–L1,OpenVLA-7B,L1 regression,08_offset_y_clean,99,132.338513,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,0,5618.686144,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,1,5616.361104,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,2,5625.102453,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,3,5653.938355,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,4,5669.526963,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,5,5675.527235,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,6,5687.460046,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,7,5685.952795,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,8,5688.806723,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,9,5694.26455,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,10,5694.216683,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,11,5702.383128,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,12,5699.600733,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,13,5701.774999,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,14,5701.415994,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,15,5702.327136,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,16,5705.492519,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,17,5706.950304,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,18,5708.511787,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,19,5711.017579,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,20,5712.122527,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,21,5711.389197,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,22,5709.850127,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,23,5710.236974,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,24,5715.669661,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,25,5712.629269,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,26,5711.899878,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,27,5710.387838,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,28,5727.145261,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,29,5727.723936,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,30,5726.993537,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,31,5722.227374,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,32,5727.118037,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,33,5723.133966,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,34,5723.037168,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,35,5724.011007,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,36,5723.444496,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,37,5721.760986,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,38,5719.345788,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,39,5723.223342,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,40,5725.729204,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,41,5726.952081,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,42,5723.347744,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,43,5722.379807,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,44,5724.087207,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,45,5724.682231,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,46,5721.770897,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,47,5723.051733,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,48,5724.26317,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,49,5714.703903,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,50,5723.475181,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,51,5725.704675,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,52,5723.239436,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,53,5723.79969,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,54,5723.195378,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,55,5731.712699,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,56,5725.315016,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,57,5722.058535,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,58,5725.979189,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,59,5722.508041,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,60,5722.447843,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,61,5731.941693,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,62,5725.524199,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,63,5718.737689,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,64,5725.432371,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,65,5721.945143,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,66,5723.268239,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,67,5724.020071,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,68,5724.447586,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,69,5723.731385,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,70,5726.094548,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,71,5724.853554,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,72,5722.73948,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,73,5721.859501,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,74,5723.978787,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,75,5726.707796,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,76,5736.360013,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,77,5726.497479,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,78,5722.25101,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,79,5721.50808,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,80,5720.003268,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,81,5722.262642,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,82,5722.467771,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,83,5721.941328,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,84,5722.476132,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,85,5724.827075,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,86,5723.452422,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,87,5721.689803,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,88,5723.404084,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,89,5724.972357,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,90,5728.468045,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,91,5723.482825,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,92,5726.021566,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,93,5723.678644,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,94,5724.8366,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,95,5725.81987,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,96,5725.998898,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,97,5723.574638,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,98,5719.664824,"[8, 2]",cuda-device-map-1gpu
+OpenVLA–diffusion,OpenVLA-7B,Diffusion,08_offset_y_clean,99,5722.709549,"[8, 2]",cuda-device-map-1gpu

@@ -1,0 +1,9 @@
+{
+  "package_date": "2026-12-03",
+  "base_repository": "https://github.com/microvla/materials",
+  "base_commit": "dcc63f8a60251ab3e0ee14ade0c2f9ee6ac25f40",
+  "includes_uncommitted_working_tree_changes": true,
+  "hf_repository": "microvla/microvla-weights",
+  "hf_revision": "3a1b8ffd732375e41a618b40474296c706815953",
+  "scope": "software, figure data, videos and website; manuscripts excluded"
+}

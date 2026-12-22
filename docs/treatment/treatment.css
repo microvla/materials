@@ -1,0 +1,23 @@
+.treatment-reel { color: inherit; min-width: 0; }
+.tr-clips { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(8px,1.2vw,20px); }
+.tr-clips:focus-visible, .treatment-reel :is(button,input,summary):focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+.tr-clip { margin: 0; min-width: 0; }
+.tr-clip video { display:block; width:100%; height:auto; aspect-ratio:18/11; background:#121a20; border-radius:10px; }
+.tr-clip figcaption { display:grid; gap:4px; padding:14px 0 4px; color:inherit; }
+.tr-clip strong { color:var(--brand); font-weight:600; font-size:1.02rem; }
+.tr-clip figcaption span, .tr-rate, .tr-full summary span { font-family:var(--font-sans); font-size:.79rem; font-variant-numeric:tabular-nums; white-space:nowrap; opacity:.78; }
+.tr-transport { display:flex; align-items:center; gap:16px; padding:18px 0 12px; }
+.tr-toggle { font:inherit; color:var(--brand); display:inline-flex; align-items:center; justify-content:center; gap:9px; background:transparent; border:1px solid var(--brand-light); padding:8px 12px; border-radius:20px; min-width:84px; cursor:pointer; }
+.tr-toggle:hover { background:color-mix(in srgb,var(--brand-light) 30%,white); border-color:var(--brand); }
+.tr-glyph { display:inline-block; width:0; height:0; border-top:5px solid transparent; border-bottom:5px solid transparent; border-left:8px solid currentColor; box-sizing:content-box; }
+.tr-toggle.is-playing .tr-glyph { width:3px; height:10px; border:0; border-left:2px solid; border-right:2px solid; }
+.tr-seek { flex:1; min-width:28px; cursor:pointer; accent-color:var(--brand); }
+.tr-full { margin-top:1rem; }
+.tr-full summary { color:var(--brand); cursor:pointer; font-weight:550; width:fit-content; }
+.tr-full summary span { margin-left:5px; }
+.tr-full video { display:block; margin:1rem auto 0; width:min(100%,840px); aspect-ratio:4/3; border-radius:10px; background:#10191f; }
+@media(max-width:650px) {
+  .tr-clips { grid-template-columns:repeat(3,minmax(230px,78%)); overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:8px; }
+  .tr-clip { scroll-snap-align:start; }
+  .tr-transport { gap:10px; }
+}
